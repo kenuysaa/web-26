@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA · Nova publicação</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/paginas/publicar.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header id="topo" class="topo"></header>
+    <main class="container pagina" id="pagina" hidden>
+      <a href="index.html" class="voltar">← Voltar</a>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h1 class="pagina-titulo" id="titulo-pagina">Nova publicação</h1>
+        <p class="subtitulo">A autoria vem da sua conta institucional. Campos com * são obrigatórios.</p>
+      </div>
+      <div class="duas-colunas">
+        <form id="form" class="coluna-principal cartao" novalidate>
+          <label class="campo" id="c-titulo">Título *
+            <input id="titulo" name="titulo" maxlength="200" placeholder="Um título claro e direto">
+            <span class="contador" id="n-titulo">0/200</span>
+          </label>
+          <label class="campo" id="c-descricao">Descrição curta *
+            <textarea id="descricao" name="descricao" rows="2" maxlength="500" placeholder="Resumo de uma ou duas frases, mostrado no card"></textarea>
+            <span class="contador" id="n-descricao">0/500</span>
+          </label>
+          <div style="display:flex;flex-wrap:wrap;gap:16px">
+            <label class="campo" id="c-categoria" style="flex:2 1 260px">Categoria *
+              <select id="categoria" name="categoria_id"><option value="">Selecione…</option></select>
+            </label>
+            <label class="campo" style="flex:1 1 180px">Subtipo (opcional)
+              <input id="subtipo" name="subtipo" maxlength="40" placeholder="PIBIC, PIBIT, PACE…">
+            </label>
+          </div>
+          <div class="campo">
+            <span id="rotulo-imagem">Imagem de capa *</span>
+            <div class="zona-upload" id="zona-upload">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B5F68" stroke-width="1.5" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/></svg>
+              <span id="info-imagem">Uma imagem JPG, PNG ou WebP de até 5 MB.</span>
+              <label class="btn btn-contorno btn-pequeno" style="cursor:pointer">
+                <span id="botao-imagem">Selecionar imagem</span>
+                <input id="imagem" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only">
+              </label>
+            </div>
+          </div>
+          <div class="campo editor-texto" id="c-conteudo">
+            <label for="conteudo">Conteúdo *</label>
+            <div id="barra-editor"></div>
+            <textarea id="conteudo" name="conteudo" rows="10" placeholder="Escreva o texto completo da publicação"></textarea>
+            <span class="dica">Use os botões para negrito, itálico, subtítulo, citação e lista.</span>
+          </div>
+          <p id="faltando" class="erro" role="alert" hidden></p>
+          <p id="erro" class="erro" role="alert" hidden></p>
+          <div class="acoes">
+            <a id="cancelar" href="index.html" class="btn btn-sec">Cancelar</a>
+            <button id="enviar" class="btn">Publicar</button>
+          </div>
+        </form>
+        <aside class="coluna-lateral">
+          <h2 class="rotulo-secao">Prévia do card</h2>
+          <div class="previa-card">
+            <div class="previa-img" id="previa-img">Sem imagem</div>
+            <div class="previa-corpo">
+              <span class="selo" id="previa-cat">Categoria</span>
+              <strong id="previa-titulo">Título da publicação</strong>
+              <span id="previa-desc">A descrição curta aparece aqui.</span>
+              <span style="font-size:13px" id="previa-autor"></span>
+            </div>
+          </div>
+          <div class="caixa-info" id="caixa-moderar" hidden>
+            <strong>Quer ajudar a moderar?</strong>
+            <span>Usuários institucionais podem pedir o papel de administrador. Um admin avalia o pedido.</span>
+            <a href="solicitar-admin.html" class="btn btn-contorno btn-pequeno" style="align-self:flex-start">Solicitar papel de administrador</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <div id="aviso"><p class="aviso">Carregando…</p></div>
+    <footer id="rodape"></footer>
+  </div>
+</body>
+</html>

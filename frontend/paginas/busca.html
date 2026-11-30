@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA · Pesquisa</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/paginas/busca.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header id="topo" class="topo"></header>
+    <main class="container pagina">
+      <a href="index.html" class="voltar">← Voltar</a>
+      <form id="form-busca" role="search" style="display:flex;flex-direction:column;gap:10px">
+        <h1 class="pagina-titulo" style="font-size:36px">Pesquisa</h1>
+        <label class="busca-campo">
+          <span class="sr-only">Pesquisar publicações pelo título</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="busca" name="busca" type="search" maxlength="100" placeholder="Pesquisar por título… (Enter para buscar)" autofocus>
+        </label>
+      </form>
+      <div class="busca-layout">
+        <aside class="filtros" aria-label="Filtros">
+          <div class="filtros-topo">
+            <h2>Filtros</h2>
+            <button id="limpar" type="button" class="btn-texto">Limpar</button>
+          </div>
+          <fieldset id="f-categorias"><legend>Categoria</legend></fieldset>
+          <fieldset>
+            <legend>Período</legend>
+            <label class="opcao"><input type="radio" name="periodo" value="todos"> Qualquer data</label>
+            <label class="opcao"><input type="radio" name="periodo" value="mes"> Último mês</label>
+            <label class="opcao"><input type="radio" name="periodo" value="seis"> Últimos 6 meses</label>
+          </fieldset>
+          <fieldset>
+            <legend>Ordenar</legend>
+            <label class="opcao"><input type="radio" name="ordem" value="recentes"> Mais recentes</label>
+            <label class="opcao"><input type="radio" name="ordem" value="antigos"> Mais antigas</label>
+          </fieldset>
+        </aside>
+        <section class="resultados" aria-label="Resultados">
+          <span id="contagem" class="contagem" aria-live="polite">Carregando…</span>
+          <div id="lista" class="resultados"></div>
+        </section>
+      </div>
+    </main>
+    <footer id="rodape"></footer>
+  </div>
+</body>
+</html>

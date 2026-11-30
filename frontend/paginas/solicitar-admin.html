@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA · Solicitar acesso de administrador</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/paginas/solicitar-admin.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header id="topo" class="topo"></header>
+    <main class="container pagina">
+      <a href="index.html" class="voltar">← Voltar</a>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h1 class="pagina-titulo">Solicitar acesso de administrador</h1>
+        <p class="subtitulo">Administradores ajudam a manter a ADA confiável. Conte por que você quer moderar; um administrador atual vai avaliar seu pedido.</p>
+      </div>
+      <div class="duas-colunas">
+        <div class="coluna-principal cartao" id="principal">
+          <p class="aviso">Carregando…</p>
+        </div>
+        <aside class="coluna-lateral">
+          <div class="caixa-info">
+            <strong>O que um administrador faz</strong>
+            <ul>
+              <li>Julga denúncias de plágio, conteúdo ofensivo e informação falsa.</li>
+              <li>Arquiva artigos que violam as diretrizes da UFAM.</li>
+              <li>Avalia pedidos de novos administradores.</li>
+              <li>Gerencia as contas de administrador.</li>
+            </ul>
+          </div>
+          <div class="caixa-info">
+            <strong>Requisitos</strong>
+            <ul>
+              <li>Conta ativa com e-mail @ufam.edu.br</li>
+              <li>Só um pedido pendente por vez</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <template id="tpl-form">
+        <form id="form" novalidate style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;flex-wrap:wrap;gap:16px">
+            <label class="campo" style="flex:1 1 240px">Nome<input id="d-nome" disabled></label>
+            <label class="campo" style="flex:1 1 240px">E-mail institucional<input id="d-email" disabled></label>
+            <label class="campo" style="flex:1 1 240px">Vínculo<input id="d-vinculo" disabled></label>
+            <label class="campo" style="flex:1 1 240px">Curso ou setor<input id="d-curso" disabled></label>
+          </div>
+          <span class="dica">Esses dados vêm do diretório da UFAM e não podem ser alterados aqui.</span>
+          <label class="campo">Por que você quer ser administrador? *
+            <textarea id="motivo" rows="5" maxlength="500" placeholder="Conte sua experiência com a comunidade e como pretende ajudar a moderar."></textarea>
+            <span class="contador" id="n-motivo">0/500</span>
+          </label>
+          <label class="checagem"><input id="aceito" type="checkbox"> Li as diretrizes da UFAM para conteúdo e me comprometo a julgar denúncias com imparcialidade.</label>
+          <p id="erro" class="erro" role="alert" hidden></p>
+          <div class="acoes">
+            <a href="index.html" class="btn btn-sec">Cancelar</a>
+            <button id="enviar" class="btn">Enviar solicitação</button>
+          </div>
+        </form>
+      </template>
+    </main>
+    <footer id="rodape"></footer>
+  </div>
+</body>
+</html>
