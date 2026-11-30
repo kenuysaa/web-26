@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.test
+backend/uploads/
+backend/tests/.uploads/
+frontend/dist/
+__pycache__/
+.vscode/
