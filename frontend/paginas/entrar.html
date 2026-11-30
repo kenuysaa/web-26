@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA · Entrar ou criar conta</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/paginas/entrar.js"></script>
+</head>
+<body>
+  <div class="entrar">
+    <section class="entrar-lado">
+      <svg class="ondas" width="820" height="520" viewBox="0 0 800 500" aria-hidden="true">
+        <g fill="none" stroke="#F8F5EF" stroke-width="1.6" stroke-linecap="round">
+          <path d="M-20 420 C80 330 140 470 240 380 S420 250 520 330 S700 430 820 300"/>
+          <path d="M-20 394 C80 304 140 444 240 354 S420 224 520 304 S700 404 820 274"/>
+          <path d="M-20 368 C80 278 140 418 240 328 S420 198 520 278 S700 378 820 248"/>
+          <path d="M-20 342 C80 252 140 392 240 302 S420 172 520 252 S700 352 820 222"/>
+          <path d="M-20 290 C80 200 140 340 240 250 S420 120 520 200 S700 300 820 170"/>
+          <path d="M-20 264 C80 174 140 314 240 224 S420 94 520 174 S700 274 820 144"/>
+          <path d="M-20 238 C80 148 140 288 240 198 S420 68 520 148 S700 248 820 118"/>
+          <path d="M-20 212 C80 122 140 262 240 172 S420 42 520 122 S700 222 820 92"/>
+        </g>
+        <path d="M-20 316 C80 226 140 366 240 276 S420 146 520 226 S700 326 820 196" fill="none" stroke="#E0A33A" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="240" cy="276" r="7" fill="#E0A33A"/>
+        <circle cx="240" cy="276" r="18" fill="none" stroke="#E0A33A" stroke-width="2"/>
+      </svg>
+      <div id="marca"></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <h1>Publique o que você faz no ICET</h1>
+        <p>Ler é livre para todos. Para publicar e denunciar conteúdo, entre com seu e-mail institucional da UFAM.</p>
+      </div>
+      <small>Universidade Federal do Amazonas · UFAM/ICET · Itacoatiara</small>
+    </section>
+
+    <main class="entrar-form">
+      <div class="entrar-caixa">
+        <a href="index.html" class="voltar">← Voltar</a>
+        <div class="alternar" role="tablist" aria-label="Entrar ou criar conta">
+          <button type="button" role="tab" id="aba-entrar" aria-selected="true">Entrar</button>
+          <button type="button" role="tab" id="aba-cadastro" aria-selected="false">Criar conta</button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <h2 id="titulo">Entrar</h2>
+          <p id="subtitulo" class="subtitulo" style="font-size:15px">Use seu e-mail institucional e sua senha.</p>
+        </div>
+        <form id="form" novalidate style="display:flex;flex-direction:column;gap:16px">
+          <label id="campo-email" class="campo">
+            E-mail institucional
+            <input id="email" type="email" autocomplete="email" placeholder="nome@ufam.edu.br" aria-describedby="email-ajuda">
+            <span id="email-ajuda" class="dica">Use seu e-mail @ufam.edu.br.</span>
+          </label>
+          <div id="ficha" class="ficha" role="status" hidden>
+            <strong id="ficha-nome"></strong>
+            <span id="ficha-dados"></span>
+            <button id="trocar-email" type="button" class="btn-texto" style="align-self:flex-start;padding:0">Não é você? Trocar e-mail</button>
+          </div>
+          <label id="campo-senha" class="campo">
+            <span id="rotulo-senha">Senha</span>
+            <span class="senha">
+              <input id="senha" type="password" autocomplete="current-password" required>
+              <button id="ver-senha" type="button" aria-label="Mostrar senha" aria-pressed="false"></button>
+            </span>
+            <span id="dica-senha" class="dica" hidden>Mínimo de 8 caracteres.</span>
+          </label>
+          <p id="erro" class="erro" role="alert" hidden></p>
+          <button id="enviar" class="btn btn-largo" disabled>Entrar</button>
+        </form>
+        <p class="dica" style="font-size:14px;margin:0">Administradores usam o mesmo login. O painel aparece para contas com papel de administrador.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
