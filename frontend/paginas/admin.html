@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA · Painel do administrador</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/paginas/admin.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header id="topo" class="topo"></header>
+    <main class="container pagina">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h1 class="pagina-titulo">Painel do administrador</h1>
+        <p class="subtitulo">Julgue denúncias com base nas diretrizes da UFAM. Use as abas para avaliar pedidos de administrador e gerenciar as contas de admin.</p>
+      </div>
+      <nav class="abas" role="tablist" aria-label="Seções do painel">
+        <a class="aba" role="tab" href="admin.html?aba=denuncias" data-aba="denuncias">Denúncias <span class="badge" hidden></span></a>
+        <a class="aba" role="tab" href="admin.html?aba=solicitacoes" data-aba="solicitacoes">Solicitações de admin <span class="badge" hidden></span></a>
+        <a class="aba" role="tab" href="admin.html?aba=admins" data-aba="admins">Administradores</a>
+      </nav>
+      <section id="painel" role="tabpanel" class="secao"><p class="aviso">Carregando…</p></section>
+    </main>
+    <footer id="rodape"></footer>
+  </div>
+</body>
+</html>
