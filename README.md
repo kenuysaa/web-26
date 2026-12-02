@@ -16,6 +16,12 @@ Uma plataforma web para divulgar pesquisas, projetos acadêmicos e eventos cultu
 | Banco de Dados | PostgreSQL |
 | Testes | Vitest |
 
+# Divisão de Tarefas
+| Dev | Atribuição |
+|---------------|----------------------------------------|
+| Clara Letícia | Front-end, Protopicação e Documentação |
+| Guilherme Kenuy | Back-end, Testes e Organização do Repositorio |
+
 # Como usar o sistema
 
 Este guia leva o ADA do zero até funcionando no seu computador (exemplos em Linux/Ubuntu). Em outros sistemas os passos são os mesmos: só muda a forma de instalar o Node.js e o PostgreSQL.
